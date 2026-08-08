@@ -20,13 +20,15 @@ than static attributes.
  within-cluster sum of squares of 1,591.7 versus 2,035.2 and 2,895.7 for the two alternative feature sets
  tested.
 
-| Segment   | Size     | Pattern                                  | Customer Type |
-| Cluster 1 | 83 (34%) | Low, flat usage all day                  | Low-consumption / energy-conscious |
-| Cluster 0 | 46 (19%) | Sharp evening peak (38% of day)          | Working household |
-| Cluster 5 | 49 (20%) | Morning-oriented, secondary evening rise | Morning-active / partially home-based |
-| Cluster 4 | 36 (15%) | Elevated usage across the whole day      | Larger / higher-need household |
+| Segment   | Size     | Pattern                                  | Customer Type                        |
+|-----------|----------|------------------------------------------|--------------------------------------|
+| Cluster 1 | 83 (34%) | Low, flat usage all day                  | Low-consumption / energy-conscious   |
+| Cluster 0 | 46 (19%) | Sharp evening peak (38% of day)          | Working household                    |
+| Cluster 5 | 49 (20%) | Morning-oriented, secondary evening rise | Morning-active / partially home-based|
+| Cluster 4 | 36 (15%) | Elevated usage across the whole day      | Larger / higher-need household       |
 | Cluster 3 | 23 (10%) | Late-evening rise, low daytime           | Late-active (shift workers/students) |
 | Cluster 2 | 4 (2%)   | Extreme, isolated mid-morning spike      | Outlier - investigate appliance/data |
+
 
 ## Approach
 
