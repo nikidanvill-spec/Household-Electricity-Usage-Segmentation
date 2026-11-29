@@ -43,16 +43,17 @@ than static attributes.
 ## Contents
 
 ```
-02-household-electricity-clustering/
+Household-Electricity-Usage-Segmentation/
 ├── notebook/
-│ └── household_electricity_segmentation.ipynb # full analysis, code + outputs
+│   └── household_electricity_segmentation.ipynb    # full analysis, code + outputs
 ├── report/
-│ └── Household_Electricity_Business_Report.docx # written business report
+│   └── Household_Electricity_Business_Report.docx  # written business report
 ├── slides/
-│ └── Household_Electricity_Business_Presentation.pptx
-├── images/ # figures, incl. Power BI dashboard 
+│   └── Household_Electricity_Business_Presentation.pptx
+├── images/                                         # figures, including Power BI dashboard mockup
 ├── data/
-└── power.csv # 241 households x 48 half-hourly readings
+│   └── power.csv                                   # 241 households × 48 half-hourly readings
+└── README.md
 ```
 
 ## Key Documents
